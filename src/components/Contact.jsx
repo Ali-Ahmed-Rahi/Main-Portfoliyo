@@ -39,6 +39,7 @@ const Contact = () => {
                 <div className="flex flex-col gap-1">
                   <span>01617716481</span>
                 <span>01861446244</span>
+                <p>helllo</p>
                 </div>
               </p>
               <p className="flex items-center">
