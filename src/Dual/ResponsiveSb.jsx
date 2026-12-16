@@ -1,11 +1,11 @@
-import Link from "next/link";
+import Link from 'next/link';
 
 const ResponsiveSb = () => {
   const menuItems = [
-    { label: "Home", href: "/" },
-    { label: "About", href: "/#about" },
-    { label: "Projects", href: "/#projects" },
-    { label: "Contact", href: "/#contact" }
+    { label: 'Home', href: '/' },
+    { label: 'About', href: '/#about' },
+    { label: 'Projects', href: '/#projects' },
+    { label: 'Contact', href: '/#contact' },
   ];
 
   return (
@@ -25,24 +25,13 @@ const ResponsiveSb = () => {
               viewBox="0 0 24 24"
               stroke="currentColor"
             >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth="2"
-                d="M4 6h16M4 12h16M4 18h7"
-              />
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h7" />
             </svg>
           </button>
-          <ul
-            tabIndex={0}
-            className="menu menu-sm dropdown-content bg-black border border-yellow-500 rounded-box z-[1] mt-3 w-[250px] p-2 shadow gap-4"
-          >
+          <ul tabIndex={0} className="menu menu-sm dropdown-content bg-black border border-yellow-500 rounded-box z-[1] mt-3 w-[250px] p-2 shadow gap-4">
             {menuItems.map((item, index) => (
               <li key={index}>
-                <Link
-                  href={item.href}
-                  className="text-yellow-500  rounded text-lg "
-                >
+                <Link href={item.href} className="text-yellow-500 rounded text-lg">
                   {item.label}
                 </Link>
               </li>
@@ -52,7 +41,9 @@ const ResponsiveSb = () => {
       </div>
 
       <div className="navbar-center">
-        <Link href="/" className="btn btn-ghost text-xl text-yellow-500">Portfolio</Link>
+        <Link href="/" className="btn btn-ghost text-xl text-yellow-500">
+          Portfolio
+        </Link>
       </div>
 
       <div className="navbar-end" />

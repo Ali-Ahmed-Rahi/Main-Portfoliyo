@@ -1,10 +1,9 @@
-import AboutMe from "../components/AboutMe";
-import Banner from "../components/Banner";
-import Contact from "../components/Contact";
-import ExperienceSection from "../components/Experiences";
-import Project from "../components/Project";
-import Skills from "../components/Skills";
-import Reveal from "../helpers/Reveal";
+import AboutMe from '../components/AboutMe';
+import Banner from '../components/Banner';
+import Contact from '../components/Contact';
+import ExperienceSection from '../components/Experiences';
+import Project from '../components/Project';
+import Skills from '../components/Skills';
 
 const HomeBar = () => {
   return (
@@ -14,38 +13,25 @@ const HomeBar = () => {
           <Banner />
         </section>
 
-        <section
-          id="about"
-          className="border-t-2 md:border-none border-yellow-500 rounded-3xl p-5 md:p-0 mt-10"
-        >
-          <Reveal>
-            <AboutMe />
-          </Reveal>
+        <section id="about" className="border-t-2 md:border-none border-yellow-500 rounded-3xl p-5 md:p-0 mt-10">
+          <AboutMe />
         </section>
       </div>
 
       <section id="skills">
-        <Reveal>
-          <Skills />
-        </Reveal>
+        <Skills />
       </section>
 
       <section id="projects">
-        <Reveal>
-          <Project />
-        </Reveal>
+        <Project />
       </section>
 
       <section>
-        <Reveal>
-          <ExperienceSection />
-        </Reveal>
+        <ExperienceSection />
       </section>
 
       <section id="contact">
-        <Reveal>
-          <Contact />
-        </Reveal>
+        <Contact />
       </section>
     </div>
   );

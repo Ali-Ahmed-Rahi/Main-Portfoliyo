@@ -1,4 +1,4 @@
-import HomeBar from "../src/Dual/HomeBar";
+import HomeBar from '@/Dual/HomeBar';
 
 export default function HomePage() {
   return <HomeBar />;

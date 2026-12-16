@@ -8,7 +8,6 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
-.next
 dist
 dist-ssr
 *.local
@@ -25,3 +24,9 @@ dist-ssr
 *.sw?
 
 .vercel
+
+# Next.js
+.next/
+out/
+build/
+

@@ -1,7 +1,7 @@
-"use client";
+'use client';
 
+import Image from 'next/image';
 import { useState } from "react";
-import Image from "next/image";
 import profile from "../assets/profile-logo.jpg";
 import GlowWrapper from "./GlowWrapper";
 
@@ -21,6 +21,8 @@ const ProfileSelect = () => {
         <Image
           src={profile}
           alt="Ali Ahmed Rahi"
+          width={160}
+          height={160}
           className="h-40 w-40 rounded-full object-cover shadow-lg"
         />
       </GlowWrapper>
